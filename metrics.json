@@ -1,0 +1,9 @@
+{
+  "category_model": "Naive Bayes",
+  "category_accuracy": 0.96875,
+  "category_macro_f1": 0.9686970921500819,
+  "priority_strategy": "ML (Logistic Regression)",
+  "use_rule_escalation": false,
+  "priority_macro_f1": 0.7722592298377723,
+  "priority_accuracy": 0.7794117647058824
+}
